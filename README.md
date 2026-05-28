@@ -13,7 +13,6 @@ The goal of this project is to develop a **domain-specific application** that co
 - **src/**: Contains Python-based chatbot script and Streamlit main script.
 - **src/materials/**: Contains data that our model will use to answer questions.
 - **report/**: Stores [Report](report) files.
-- **video/**: Contains [video](video) presentation. You can also watch the video on [YouTube](https://youtu.be/wo-0wUplqSM).
 - **.env**: Contains API keys.
 
 ## Dependencies
@@ -25,8 +24,8 @@ The goal of this project is to develop a **domain-specific application** that co
 - pypdf
 
 ## Usage
-1. Clone the repository: `git clone https://github.com/Faridghr/Simple-RAG-Chatbot.git`
-2. Navigate to the project directory: `cd Simple-RAG-Chatbot`
+1. Clone the repository
+2. Navigate to the project directory: 
 3. Install dependencies: `pip install -r requirements.txt`
 4. Set up your LLM.
 5. Set up your Pinecone API key in `.env` file.
@@ -35,12 +34,6 @@ The goal of this project is to develop a **domain-specific application** that co
 7. Open your web browser and navigate to the URL provided by Streamlit (usually http://localhost:8501).
 8. Interact with the chatbot by typing messages and receiving responses from the local LLM service.
 
-## Setting Up OpenAI API
-1. Enter our OpenAI account and navigate to [OpenAI Platform](https://platform.openai.com/apps). 
-2. Navigate to the API section.
-3. Proceed to create a new API key by pressing '+ Create' new secret key.
-4. Select a suitable name to remember and press the Create secret key button.
-5. Copy the secret key and add your OpenAI API Keys in a file called `.env`.
 
 ## Setting up Pinecone
 1. To create a PineCone account, sign up via this link: [Pinecone](https://www.pinecone.io/)
